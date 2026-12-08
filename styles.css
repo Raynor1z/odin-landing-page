@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
 body {
-  height: 100vh;
+  min-height: 100vh;
   margin: 0;
   font-family: Roboto, sans-serif;
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 64px;
+  gap: 16px;
 }
 
 .header{
@@ -57,6 +57,30 @@ body {
     height: 150px;
     border: 4px solid blue;
     border-radius: 12px;
+}
+
+.quote{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #eee;
+}
+
+.big-quote,
+.quote-author {
+    max-width: 400px;
+    width: 100%;
+}
+
+.quote-author {
+    text-align: right;
+}
+
+.cta-border{
+    border: 5px solid blue;
+    height: 200px;
+    width: 150px;
 }
 
 .image{
